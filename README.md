@@ -7,8 +7,7 @@
 ----------------------------------------------------------------------------------------------
 
   > - E-mail: <mcodecooker@gmail.com> 
-  > - Github: [codecooker1](https://github.com/codecooker1) 
-  > - Facebook: [codecooker](https://www.facebook.com/codecooker) 
+  > - Github: [codecooker1](https://github.com/codecooker1)
   > - X: [@Codecookermintz](https://x.com/Codecookermintz)
 
 ----------------------------------------------------------------------------------------------
