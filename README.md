@@ -13,4 +13,4 @@
 
 ![codecooker1's Time Coding](https://github-readme-stats.hackclub.dev/api/wakatime?username=18209&api_domain=hackatime.hackclub.com&&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8&theme=nord)
 
-![codecooker1's Streak](https://github-readme-stats-sand-chi-87.vercel.app/?user=codecooker1&theme=nord&hide_border=true)
+![codecooker1's Streak](https://github-readme-streak-stats-orcin-psi.vercel.app?user=codecooker1&theme=nord&hide_border=true&border_radius=6.5&short_numbers=true&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
