@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @codecooker1
 - 👀 I’m interested in everything related to computer and problem solving
 - 🌱 I’m currently learning Python and ML
-- 💞️ I’m looking to collaborate on Python, AI, Web Backend, Systems and anything else interesting
+- 💞️ I’m looking to collaborate on C/C++, Python, AI, Web Backend, Systems and anything else interesting
 - 📫 Email me at: mcodecooker@gmail.com
 - 😄 Pronouns: He/His
 - ⚡ Fun fact: I really love '''<myself>'''
